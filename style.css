@@ -10,6 +10,8 @@
   --ink:#2f4a2a;         /* teks di atas tombol/gradient */
   --border:rgba(110,165,90,.35);
   --grad:linear-gradient(120deg,#c6e9b8,#fbefae);
+  /* alias untuk halaman detail game */
+  --blue:var(--accent);--matcha:#9a7b12;--mint:var(--green);--sky:var(--yellow);--card:var(--surface);
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
@@ -93,9 +95,12 @@ body .screenshot-slider-wrap{display:block}
 .copy{font-size:.9rem;opacity:.75;margin-top:14px}
 
 /* Halaman detail game */
-body .detail-hero{color:var(--text)}
-body .detail-hero h1{background:linear-gradient(90deg,#4f9a45,#d3a91f);-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise .9s both;overflow-wrap:anywhere}
-body .game-tag{background:rgba(198,233,184,.5);border-color:#8fc47f}
+body .detail-hero{color:#fff;--blue:#d6f2c8;--matcha:#fdf1b8;--text:#fff}
+body .detail-hero a:not(.btn):not(.play-btn):not(.detail-btn){color:#d6f2c8}
+body .detail-hero p,body .detail-hero span{color:#fdf1b8}
+body .detail-hero h1{background:linear-gradient(90deg,#c6e9b8,#fbefae);-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise .9s both;overflow-wrap:anywhere;filter:drop-shadow(0 3px 10px rgba(0,0,0,.5))}
+body .game-tag{background:rgba(198,233,184,.28);border:1px solid #c6e9b8;color:#fdf1b8}
+body .detail-content>*:has(.screenshot-slider){grid-column:1/-1}
 body .feature-list li{transition:transform .3s;border-left:5px solid #a9d99a}
 body .feature-list li:hover{transform:translateX(8px)}
 body .detail-content>*{min-width:0;animation:rise .8s both}
