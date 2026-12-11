@@ -3,118 +3,65 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Reisyah Nayla Haniye · Indie Game Developer & 3D Artist</title>
-<link rel="stylesheet" href="style.css?v=6">
+<title>Portfolio Reisyah</title>
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
-<nav class="navbar">
-  <a class="logo" href="#top">ReisyahNH</a>
-  <ul class="nav-links">
-    <li><a href="#about" data-i18n="nav.about">Tentang</a></li>
-    <li><a href="#skills" data-i18n="nav.skills">Skill</a></li>
-    <li><a href="#experience" data-i18n="nav.exp">Pengalaman</a></li>
-    <li><a href="#projects" data-i18n="nav.projects">Game</a></li>
-    <li><a href="#gallery" data-i18n="nav.gallery">Galeri</a></li>
-    <li><a href="#contact" data-i18n="nav.contact">Kontak</a></li>
-  </ul>
-  <button id="langBtn" type="button">EN</button>
-</nav>
-
-<header class="hero" id="top">
-  <div class="hero-text">
-    <p class="hello" data-i18n="hero.hello">Halo, aku</p>
-    <h1>Reisyah Nayla Haniye</h1>
-    <p class="role">Indie Game Developer • 3D Artist</p>
-    <p class="lead" data-i18n="hero.lead">Aku bikin game dan model 3D dari Surabaya, dari ide kecil sampai bisa dimainkan.</p>
-    <div class="actions">
-      <a class="btn" href="#projects" data-i18n="hero.cta1">Lihat game saya</a>
-      <a class="btn ghost" href="#contact" data-i18n="hero.cta2">Hubungi saya</a>
-    </div>
-  </div>
-  <div class="stage">
-    <img src="images/profile.jpg" class="profile" alt="Foto Reisyah">
-    <span class="sticker" data-i18n="hero.sticker">Unity • Blender</span>
-  </div>
+<nav class="navbar"><div class="logo">ReisyahNH</div><ul class="nav-links"><li><a href="#about" data-i18n="nav.about">About</a></li><li><a href="#skills" data-i18n="nav.skills">Skills</a></li><li><a href="#experience" data-i18n="nav.exp">Experience</a></li><li><a href="#projects" data-i18n="nav.projects">Projects</a></li><li><a href="#gallery" data-i18n="nav.gallery">Gallery</a></li><li><a href="#contact" data-i18n="nav.contact">Contact</a></li></ul><button id="langBtn" type="button">EN</button></nav>
+<header class="hero">
+<div><h1>Reisyah Nayla Haniye</h1><p class="role">Indie Game Developer • 3D Artist</p>
+<div class="actions"><a class="btn" href="#projects" data-i18n="hero.cta1">Lihat game saya</a><a class="btn ghost" href="#contact" data-i18n="hero.cta2">Hubungi saya</a></div></div>
+<div class="stage"><div class="orbit"></div><img src="images/profile.jpg" class="profile" alt="Foto Reisyah"></div>
 </header>
-
-<section id="about" class="band-sage">
-  <h2 data-i18n="about.title">Tentang aku</h2>
-  <div class="about-grid">
-    <div class="about-item"><h3 data-i18n="about.bgT">Latar belakang</h3><p data-i18n="about.bg">Lulusan jurusan Pengembangan Perangkat Lunak dan Gim (PPLG) dari SMKN 12 Surabaya, dengan fondasi di pemrograman, pengembangan web, dan pembuatan game.</p></div>
-    <div class="about-item"><h3 data-i18n="about.passionT">Yang aku suka</h3><p data-i18n="about.passion">Bersemangat dalam game development, 3D art, dan teknologi digital. Selalu berusaha menciptakan pengalaman bermain yang inovatif dan berkesan.</p></div>
-    <div class="about-item"><h3 data-i18n="about.nowT">Saat ini</h3><p data-i18n="about.now">Menempuh pendidikan di Politeknik Elektronika Negeri Surabaya (PENS) jurusan Bisnis Digital, memadukan kemampuan teknis dengan wawasan bisnis untuk produk digital yang berdampak.</p></div>
-  </div>
-</section>
-
-<section id="skills">
-  <h2 data-i18n="skills.hard">Hard skills</h2>
-  <div class="skills hard"><span>Unity</span><span>C#</span><span>Blender</span><span>Game Design</span><span>Web Development</span></div>
-  <h2 data-i18n="skills.soft">Soft skills</h2>
-  <div class="skills soft"><span data-i18n="s.lead">Kepemimpinan</span><span data-i18n="s.team">Kerja tim</span><span data-i18n="s.comm">Komunikasi</span><span data-i18n="s.prob">Pemecahan masalah</span><span data-i18n="s.adapt">Adaptabilitas</span></div>
-</section>
-
-<section id="experience" class="band-butter">
-  <h2 data-i18n="exp.title">Pengalaman</h2>
-  <div class="timeline">
-    <div class="timeline-item"><h3 data-i18n="exp.1t">Juara 2 Game Design UBAYA</h3><p>2024</p></div>
-    <div class="timeline-item"><h3 data-i18n="exp.2t">Magang sebagai Game Art di Politeknik Elektronika Negeri Surabaya</h3><p data-i18n="exp.2d">Juni 2025 – November 2025</p></div>
-    <div class="timeline-item"><h3 data-i18n="exp.3t">Peserta Gameseed 2024 dan Gameseed 2026</h3><p>2024 – 2026</p></div>
-    <div class="timeline-item"><h3 data-i18n="exp.4t">Peserta Spacejump (PENS)</h3><p>2025 – 2026</p></div>
-  </div>
-</section>
-
-<section id="projects">
-  <h2 data-i18n="proj.title">Proyek game</h2>
-  <div class="project-grid">
-    <article class="project-card"><div class="card-img-wrap"><img src="images/game1.png" alt="Urip Iku Urup" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="img-fallback">🎮</span></div><h3>Urip Iku Urup</h3><p data-i18n="proj.1">Game horor VR</p><a class="detail-btn" href="games/uripikuurup.html" data-i18n="proj.detail">Lihat detail</a></article>
-    <article class="project-card"><div class="card-img-wrap"><img src="images/game2.png" alt="Before Tomorrow" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="img-fallback">🎮</span></div><h3>Before Tomorrow</h3><p data-i18n="proj.2">Game 3D PC</p><a class="detail-btn" href="games/project2.html" data-i18n="proj.detail">Lihat detail</a></article>
-    <article class="project-card"><div class="card-img-wrap"><img src="images/game3.jpg" alt="Langkah Pertamamu di PENS" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="img-fallback">🎮</span></div><h3>Langkah Pertamamu di PENS</h3><p data-i18n="proj.3">Game visual novel 2D</p><a class="detail-btn" href="games/project3.html" data-i18n="proj.detail">Lihat detail</a></article>
-    <article class="project-card"><div class="card-img-wrap"><img src="images/game4.png" alt="One Sweet Reason" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="img-fallback">🎮</span></div><h3>One Sweet Reason</h3><p data-i18n="proj.4">Game aksi 3D mobile</p><a class="detail-btn" href="games/project4.html" data-i18n="proj.detail">Lihat detail</a></article>
-    <article class="project-card"><div class="card-img-wrap"><img src="images/game5.png" alt="SWIRMM the Age of Fishes" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="img-fallback">🎮</span></div><h3>SWIRMM the Age of Fishes</h3><p data-i18n="proj.5">Game 2.5D PC</p><a class="detail-btn" href="games/project5.html" data-i18n="proj.detail">Lihat detail</a></article>
-  </div>
-</section>
-
-<section id="gallery" class="band-sage">
-  <h2 data-i18n="gal.title">Galeri Blender</h2>
-  <div class="gallery-slider">
-    <div class="gallery-item"><img src="images/blender1.png" alt="Blender 1" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
-    <div class="gallery-item"><img src="images/blender2.png" alt="Blender 2" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
-    <div class="gallery-item"><img src="images/blender3.png" alt="Blender 3" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
-    <div class="gallery-item"><img src="images/blender4.png" alt="Blender 4" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
-    <div class="gallery-item"><img src="images/blender5.png" alt="Blender 5" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
-    <div class="gallery-item"><img src="images/blender6.png" alt="Blender 6" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
-    <div class="gallery-item"><img src="images/blender7.png" alt="Blender 7" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
-    <div class="gallery-item"><img src="images/blender8.png" alt="Blender 8" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
-    <div class="gallery-item"><img src="images/blender9.png" alt="Blender 9" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
-    <div class="gallery-item"><img src="images/blender10.png" alt="Blender 10" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
-  </div>
-</section>
-
-<section id="contact" class="band-butter">
-  <h2 data-i18n="svc.title">Jasa freelance</h2>
-  <div class="service-container">
-    <div class="service"><h3>Unity Development</h3><p data-i18n="svc.1">Gameplay, UI, PC, Mobile, desain game</p></div>
-    <div class="service"><h3 data-i18n="svc.2t">Modeling 3D</h3><p data-i18n="svc.2">Karakter, props, environment</p></div>
-  </div>
-  <h2 data-i18n="contact.title">Kontak</h2>
-  <div class="contact-links">
-    <a href="mailto:reisyahnayla@gmail.com" class="contact-btn">📧 Email</a>
-    <a href="https://instagram.com/reisyah.haniye" class="contact-btn" target="_blank" rel="noopener">📸 Instagram</a>
-  </div>
-</section>
-
-<footer class="footer">
-  <div>
-    <h3 data-i18n="foot.title">Cari aku di sini juga</h3>
-    <p data-i18n="foot.text">Kode proyekku ada di GitHub, dan game-game studioku ada di website studio.</p>
-  </div>
-  <div class="contact-links">
-    <!-- GANTI dua link di bawah ini dengan link aslimu -->
-    <a href="https://github.com/USERNAME-GITHUB-KAMU" class="contact-btn" target="_blank" rel="noopener">GitHub</a>
-    <a href="https://LINK-WEBSITE-STUDIO-KAMU" class="contact-btn alt" target="_blank" rel="noopener" data-i18n="foot.studio">Website studio game</a>
-  </div>
-  <p class="copy">© 2026 Reisyah Nayla Haniye</p>
+<div class="marquee" aria-hidden="true"><div>Unity ✦ C# ✦ Blender ✦ Game Design ✦ Web Development ✦ Unity ✦ C# ✦ Blender ✦ Game Design ✦ Web Development ✦ </div><div>Unity ✦ C# ✦ Blender ✦ Game Design ✦ Web Development ✦ Unity ✦ C# ✦ Blender ✦ Game Design ✦ Web Development ✦ </div></div>
+<section id="about" class="fade"><h2 data-i18n="about.title">About Me</h2><div class="about-grid">
+<div class="about-card"><h3 data-i18n="about.bgT">Latar Belakang</h3><p data-i18n="about.bg">Lulusan jurusan Pengembangan Perangkat Lunak dan Gim (PPLG) dari SMKN 12 Surabaya, dengan fondasi di pemrograman, pengembangan web, dan pembuatan game.</p></div>
+<div class="about-card"><h3 data-i18n="about.passionT">Passion</h3><p data-i18n="about.passion">Bersemangat dalam game development, 3D art, dan teknologi digital. Selalu berusaha menciptakan pengalaman bermain yang inovatif dan berkesan.</p></div>
+<div class="about-card"><h3 data-i18n="about.nowT">Saat Ini</h3><p data-i18n="about.now">Menempuh pendidikan di Politeknik Elektronika Negeri Surabaya (PENS) jurusan Bisnis Digital, memadukan kemampuan teknis dengan wawasan bisnis untuk produk digital yang berdampak.</p></div>
+</div></section>
+<section id="skills" class="fade"><h2 data-i18n="skills.hard">Hard Skills</h2><div class="skills"><div class="skill">Unity</div><div class="skill">C#</div><div class="skill">Blender</div><div class="skill">Game Design</div><div class="skill">Web Development</div></div><h2 data-i18n="skills.soft">Soft Skills</h2><div class="skills"><div class="skill" data-i18n="s.lead">Leadership</div><div class="skill" data-i18n="s.team">Teamwork</div><div class="skill" data-i18n="s.comm">Communication</div><div class="skill" data-i18n="s.prob">Problem Solving</div><div class="skill" data-i18n="s.adapt">Adaptability</div></div></section>
+<section id="experience" class="fade"><h2 data-i18n="exp.title">Experience</h2><div class="timeline">
+<div class="timeline-item"><h3 data-i18n="exp.1t">Juara 2 Game Design UBAYA</h3><p>2024</p></div>
+<div class="timeline-item"><h3 data-i18n="exp.2t">Pengalaman Magang di Politeknik Elektronika Negeri Surabaya sebagai Game Art</h3><p data-i18n="exp.2d">Juni 2025 – November 2025</p></div>
+<div class="timeline-item"><h3 data-i18n="exp.3t">Peserta Gameseed 2024 dan Gameseed 2026</h3><p>2024 – 2026</p></div>
+<div class="timeline-item"><h3 data-i18n="exp.4t">Peserta Spacejump (PENS)</h3><p>2025 – 2026</p></div>
+</div></section>
+<section id="projects" class="fade"><h2 data-i18n="proj.title">Game Projects</h2><div class="project-grid">
+<article class="project-card"><div class="card-img-wrap"><img src="images/game1.png" alt="Urip Iku Urup" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="img-fallback">🎮</span></div><h3>Urip Iku Urup</h3><p data-i18n="proj.1">VR Horror Game</p><a class="detail-btn" href="games/uripikuurup.html" data-i18n="proj.detail">Lihat detail</a></article>
+<article class="project-card"><div class="card-img-wrap"><img src="images/game2.png" alt="Before Tomorrow" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="img-fallback">🎮</span></div><h3>Before Tomorrow</h3><p data-i18n="proj.2">Game 3D PC</p><a class="detail-btn" href="games/project2.html" data-i18n="proj.detail">Lihat detail</a></article>
+<article class="project-card"><div class="card-img-wrap"><img src="images/game3.jpg" alt="Langkah Pertamamu di PENS" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="img-fallback">🎮</span></div><h3>Langkah Pertamamu di PENS</h3><p data-i18n="proj.3">Game 2D Visual Novel</p><a class="detail-btn" href="games/project3.html" data-i18n="proj.detail">Lihat detail</a></article>
+<article class="project-card"><div class="card-img-wrap"><img src="images/game4.png" alt="One Sweet Reason" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="img-fallback">🎮</span></div><h3>One Sweet Reason</h3><p data-i18n="proj.4">Game 3D Mobile Action</p><a class="detail-btn" href="games/project4.html" data-i18n="proj.detail">Lihat detail</a></article>
+<article class="project-card"><div class="card-img-wrap"><img src="images/game5.png" alt="SWIRMM the Age of Fishes" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="img-fallback">🎮</span></div><h3>SWIRMM the Age of Fishes</h3><p data-i18n="proj.5">Game 2.5D PC</p><a class="detail-btn" href="games/project5.html" data-i18n="proj.detail">Lihat detail</a></article>
+</div></section>
+<section id="gallery" class="fade"><h2 data-i18n="gal.title">Blender Gallery</h2><div class="gallery-slider">
+<div class="gallery-item"><img src="images/blender1.png" alt="Blender 1" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
+<div class="gallery-item"><img src="images/blender2.png" alt="Blender 2" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
+<div class="gallery-item"><img src="images/blender3.png" alt="Blender 3" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
+<div class="gallery-item"><img src="images/blender4.png" alt="Blender 4" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
+<div class="gallery-item"><img src="images/blender5.png" alt="Blender 5" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
+<div class="gallery-item"><img src="images/blender6.png" alt="Blender 6" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
+<div class="gallery-item"><img src="images/blender7.png" alt="Blender 7" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
+<div class="gallery-item"><img src="images/blender8.png" alt="Blender 8" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
+<div class="gallery-item"><img src="images/blender9.png" alt="Blender 9" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
+<div class="gallery-item"><img src="images/blender10.png" alt="Blender 10" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span class="gallery-placeholder">🎨</span></div>
+</div></section>
+<section id="contact" class="fade"><h2 data-i18n="svc.title">Freelance Services</h2><div class="service-container">
+<div class="service"><h3>Unity Development</h3><p data-i18n="svc.1">Gameplay, UI, PC, Mobile, Design Game</p></div>
+<div class="service"><h3 data-i18n="svc.2t">3D Modeling</h3><p data-i18n="svc.2">Character, Props, Environment</p></div>
+</div><h2 data-i18n="contact.title">Contact</h2><div class="contact-links">
+<a href="mailto:reisyahnayla@gmail.com" class="contact-btn">📧 Email</a>
+<a href="https://instagram.com/reisyah.haniye" class="contact-btn" target="_blank" rel="noopener">📸 Instagram</a>
+</div></section>
+<footer class="footer fade">
+<h2 data-i18n="foot.title">Temukan aku juga di sini</h2>
+<p data-i18n="foot.text">Kode proyekku ada di GitHub, dan game-game dari studioku ada di website studio.</p>
+<div class="contact-links">
+<!-- GANTI dua link di bawah dengan link aslimu -->
+<a href="[https://github.com/ReisyahNH](https://github.com/ReisyahNH)" class="contact-btn" target="_blank" rel="noopener">🐙 GitHub</a>
+<a href="https://amamoristudio.my.id/" class="contact-btn" target="_blank" rel="noopener" data-i18n="foot.studio">🎮 Website Studio Game</a>
+</div>
+<p class="copy">© 2026 Reisyah Nayla Haniye</p>
 </footer>
-<script src="script.js?v=6"></script>
+<script src="script.js?v=7"></script>
 </body>
 </html>
