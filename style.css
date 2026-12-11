@@ -1,16 +1,15 @@
-@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap');
-/* Tema cozy: hijau pastel + kuning pastel. Ubah warna di sini saja. */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap');/* Tema cozy: hijau pastel + kuning pastel. Ubah warna di sini saja. */
 :root{
   --green:#c6e9b8;
   --yellow:#fbefae;
   --bg:#f4f9e6;
   --surface:#fffef2;
   --text:#34502f;
-  --accent:#4f8a45;      /* judul section */
-  --ink:#2f4a2a;         /* teks di atas tombol/gradient */
+  --accent:#4f8a45;     
+  --ink:#2f4a2a;         
   --border:rgba(110,165,90,.35);
   --grad:linear-gradient(120deg,#c6e9b8,#fbefae);
-  /* alias untuk halaman detail game */
+
   --blue:var(--accent);--matcha:#9a7b12;--mint:var(--green);--sky:var(--yellow);--card:var(--surface);
 }
 *{margin:0;padding:0;box-sizing:border-box}
