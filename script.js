@@ -8,11 +8,11 @@
     document.body.classList.toggle("light", light);
     themeBtn.textContent = light ? "🌙" : "☀️";
   };
-  setTheme(localStorage.getItem("theme") !== "dark");
+  setTheme(localStorage.getItem("tema2") !== "dark");
   themeBtn.onclick = () => {
     const light = !document.body.classList.contains("light");
     setTheme(light);
-    localStorage.setItem("theme", light ? "light" : "dark");
+    localStorage.setItem("tema2", light ? "light" : "dark");
   };
 
   // Menu HP
@@ -63,9 +63,6 @@
   // Galeri + zoom
   const slider = $(".gallery-slider");
   if (slider) {
-    const move = d => slider.scrollBy({ left: d * (slider.firstElementChild.offsetWidth + 18), behavior: "smooth" });
-    $(".gallery-next").onclick = () => move(1);
-    $(".gallery-prev").onclick = () => move(-1);
     $$(".gallery-item img").forEach(img => img.onclick = () => {
       const z = add("div", "zoom", document.body);
       add("img", "", z).src = img.src;
