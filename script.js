@@ -107,6 +107,15 @@
     });
   }
 
+  /* ---------- Halaman detail game: galeri di bawah Feature ---------- */
+  (() => {
+    const box = $(".detail-content"), gal = $(".screenshot-slider"), feat = $(".feature-list");
+    if (!box || !gal || !feat) return;
+    const top = el => { while (el && el.parentElement !== box) el = el.parentElement; return el; };
+    const g = top(gal), f = top(feat);
+    if (g && f && g !== f) f.after(g);
+  })();
+
   /* ---------- Zoom gambar galeri / screenshot ---------- */
   $$(".gallery-item img,.screenshot-item img").forEach(img => img.onclick = () => {
     const z = add("div", "zoom", document.body);
