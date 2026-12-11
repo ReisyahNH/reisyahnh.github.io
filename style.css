@@ -96,10 +96,10 @@ body .screenshot-slider-wrap{display:block}
 
 /* Halaman detail game */
 body .detail-hero{color:#fff;--blue:#d6f2c8;--matcha:#fdf1b8;--text:#fff}
-body .detail-hero a:not(.btn):not(.play-btn):not(.detail-btn){color:#d6f2c8}
-body .detail-hero p,body .detail-hero span{color:#fdf1b8}
-body .detail-hero h1{background:linear-gradient(90deg,#c6e9b8,#fbefae);-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise .9s both;overflow-wrap:anywhere;filter:drop-shadow(0 3px 10px rgba(0,0,0,.5))}
-body .game-tag{background:rgba(198,233,184,.28);border:1px solid #c6e9b8;color:#fdf1b8}
+body .detail-hero a:not(.btn):not(.play-btn):not(.detail-btn){color:#d6f2c8!important}
+body .detail-hero p,body .detail-hero span,body .detail-hero small,body .detail-hero li{color:#fdf1b8!important}
+body .detail-hero h1{background:linear-gradient(90deg,#c6e9b8,#fbefae);-webkit-background-clip:text;background-clip:text;color:transparent!important;animation:rise .9s both;overflow-wrap:anywhere;filter:drop-shadow(0 3px 10px rgba(0,0,0,.5))}
+body .detail-hero .game-tag,body .game-tag{background:rgba(198,233,184,.28)!important;border:1px solid #c6e9b8!important;color:#fdf1b8!important}
 body .detail-content>*:has(.screenshot-slider){grid-column:1/-1}
 body .feature-list li{transition:transform .3s;border-left:5px solid #a9d99a}
 body .feature-list li:hover{transform:translateX(8px)}
