@@ -53,12 +53,26 @@
   let lang = "id";
   try { lang = localStorage.getItem("lang") || ((navigator.language || "id").startsWith("en") ? "en" : "id"); } catch (e) {}
 
+  /* Label statis halaman detail game (deskripsi game tetap apa adanya) */
+  const DET = [
+    ["← Kembali ke Proyek","← Back to Projects"],["Galeri","Gallery"],["Ringkasan Game","Game Overview"],
+    ["Fitur","Features"],["Fitur Utama","Features"],["Info Game","Game Info"],["Tema game","Game theme"],
+    ["Tahun","Year"],["Peran","Role"],["Acara","Event"],
+    ["🎮 Main di Itch.io","🎮 Play on Itch.io"],["🌐 Website Game","🌐 Game Website"]
+  ];
+  const translateDetail = l => $$(".back-btn,.screenshots-section h2,.overview h2,.features h2,.info-card h3,.info-row .label,.play-btn").forEach(el => {
+    const t = el.dataset.orig || (el.dataset.orig = el.textContent.trim());
+    const row = DET.find(r => r[0] === t || r[1] === t);
+    if (row) el.textContent = row[l === "id" ? 0 : 1];
+  });
+
   const apply = l => {
     lang = l;
     document.documentElement.lang = l;
     $$("[data-i18n]").forEach(el => { const v = T[l][el.dataset.i18n]; if (v) el.textContent = v; });
     if (langBtn) { langBtn.textContent = l === "id" ? "EN" : "ID"; langBtn.setAttribute("aria-label", T[l]["aria.lang"]); }
     if (menu) { menu.textContent = "☰"; menu.setAttribute("aria-label", T[l]["aria.menu"]); }
+    translateDetail(l);
     try { localStorage.setItem("lang", l); } catch (e) {}
   };
   if (langBtn) langBtn.onclick = () => apply(lang === "id" ? "en" : "id");
@@ -107,13 +121,10 @@
     });
   }
 
-  /* ---------- Halaman detail game: galeri di bawah Feature ---------- */
+  /* ---------- Halaman detail game: galeri dipindah ke bawah Features ---------- */
   (() => {
-    const box = $(".detail-content"), gal = $(".screenshot-slider"), feat = $(".feature-list");
-    if (!box || !gal || !feat) return;
-    const top = el => { while (el && el.parentElement !== box) el = el.parentElement; return el; };
-    const g = top(gal), f = top(feat);
-    if (g && f && g !== f) f.after(g);
+    const sec = $(".screenshots-section"), content = $(".detail-content");
+    if (sec && content) content.after(sec);
   })();
 
   /* ---------- Zoom gambar galeri / screenshot ---------- */
